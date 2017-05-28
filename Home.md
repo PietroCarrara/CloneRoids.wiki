@@ -5,6 +5,7 @@
 A máquina tem dois tipos de sensor:
 - Positivo (verde)
 - Negativo (vermelho)
+
 Um sensor verifica a presença de asteróides na sua localização, e dispara uma ação com uma tecla quando vê um.
 
 Se o sensor é positivo, ele segura uma tecla.
