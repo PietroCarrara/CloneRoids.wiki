@@ -13,8 +13,8 @@ Se o sensor é positivo, ele segura uma tecla.
 Se ele é negativo, ele solta uma tecla.
 
 ## Gerações
-Quando o número de espécies chega ao limite, é feita a seleção do indivíduo com mais pontos, onde
+Quando o número de espécies chega ao limite, é feita a seleção dos dois indivíduos com mais pontos, onde
 ```
-pontos = AsteróidesDestruídos * 20 + SegundosDeVida
+pontos = AsteróidesDestruídos * 5 + SegundosDeVida
 ```
-Desse indivíduo, são n filhos, sendo que o nth filho compartilha n - nth características com o pai (o primeiro é um clone idêntico, e o último é um indivíduo totalmente novo)
+Desses indivíduos, são gerados vários filhos, através da combinação de características de ambos. Cada indivíduio gerado também possui uma chance de gerar mutações aleatórias, deixando o processo mais dinâmico.
